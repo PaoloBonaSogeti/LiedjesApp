@@ -1,0 +1,15 @@
+[2026-04-15T15:27:36] Created branch feature/recreate-project-layout
+[2026-04-15T15:28:21] Starting scaffold: frontend and backend
+[2026-04-15T15:34:27] Created backend and database folders
+[2026-04-15T15:48:14] Generated Angular components
+[2026-04-15T15:48:58] Created frontend services/menu directories
+[2026-04-15T16:03:08] Backend files + EF packages applied
+[2026-04-15T16:03:42] Backend dependencies installed
+[2026-04-15T16:05:27] Database migration and update completed
+[2026-04-15T16:05:40] Frontend build succeeded (ng build)
+[2026-04-15T16:05:42] Backend build succeeded (dotnet build)
+[2026-04-15T16:06:32] Frontend dev server started: http://localhost:4200 (terminal 7a04698a-f9d1-4960-a062-44c22d87c0a3)
+[2026-04-15T16:07:18] Backend API started: http://localhost:5047 (terminal 6c3330f9-cff7-41e4-b6a0-792f816e3be4)
+[2026-04-15T16:07:45] API test GET /api/genres returned 5 seeded genres.
+[2026-04-15T16:08:00] Opened browser page http://localhost:4200 for frontend demonstration.
+[2026-04-15T16:09:00] Cleaned scaffold leftovers to match requested folder/file structure.
